@@ -17,12 +17,11 @@ main{
 }
 .todo{
   min-height: 500px;
-  width: 500px;
+  width: 800px;
   display: grid;
-  grid-template-rows: 0.2fr 0.5fr 2fr;
+  grid-template-rows: 20px 150px;
   align-items: center;
   justify-content: space-evenly;
-  border: 1px solid black;
   align-items: stretch;
   justify-items: stretch;
   grid-template-columns: 1fr;
@@ -32,34 +31,71 @@ h1{
   color:black;
   font-size: 35px;
   text-align: center;
+  text-transform: uppercase;
+  font-weight: 800;
 }
 .create{
   height: 100%;
   width: 100%;
-  /* border: 1px solid black; */
   display: flex;
   justify-content: space-between;
   align-items: center;
 }
 button{
-  height: 35%;
-  width: 30%;
+  height: 30%;
+  width: 25%;
   border: 1px solid black;
   background-color: red;
-  border-radius:25px ;
+  border-radius:5px ;
+  box-shadow: 3px 3px 15px black;
+  font-size: 22px;
+  font-weight: 800;
+}
+button:hover{
+  cursor: pointer;
 }
 input{
-  height: 55%;
+  height: 35%;
   width: 65%;
+  padding-left: 25px;
+  font-size: 20px;
+  border: none;
+  background-color: orangered;
+  border-radius: 10px;
+}
+input:focus{
+  outline: none;
+}
+input::placeholder{
+  color: black;
+  text-transform: uppercase;
 }
 
 .result{
   display: grid;
-  grid-template-columns: 1fr;
-  grid-template-rows: 100px;
-  grid-auto-rows: 100px;
-  row-gap: 5px;
+  grid-template-columns: repeat(auto-fill,minmax(275px,1fr));
+  grid-template-rows: 200px;
+  grid-auto-rows: 200px;
+  row-gap: 15px;
+  column-gap: 15px;
+  /* overflow: scroll; */
 }
 .task{
-  background-color: green;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border:2px solid black;
+  height: 100%;
+  flex-direction: column;
+}
+.del{
+  height: 40px;
+  width: 100px;
+}
+.editanddel{
+  width: 100%;
+  height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
 }
